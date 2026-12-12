@@ -263,6 +263,10 @@
 "checked": "2026-11-26",
 "dub": false
 },
+"SID0004264": {
+"checked": "2026-12-12",
+"dub": false
+},
 "SID0010863": {
 "checked": "2026-11-09",
 "dub": true
@@ -332,7 +336,7 @@
 "dub": true
 },
 "SID0012062": {
-"checked": "2026-11-19",
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0012141": {
@@ -968,7 +972,7 @@
 "dub": false
 },
 "SID0019774": {
-"checked": "2026-10-13",
+"checked": "2026-12-12",
 "dub": true
 },
 "SID0019792": {
@@ -1496,7 +1500,7 @@
 "dub": true
 },
 "SID0027237": {
-"checked": "2026-11-20",
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0027256": {
@@ -2383,6 +2387,10 @@
 "checked": "2026-10-30",
 "dub": false
 },
+"SID0041203": {
+"checked": "2026-12-12",
+"dub": true
+},
 "SID0041333": {
 "checked": "2026-11-09",
 "dub": false
@@ -2448,7 +2456,7 @@
 "dub": true
 },
 "SID0043661": {
-"checked": "2026-11-20",
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0043716": {
@@ -2744,7 +2752,7 @@
 "dub": false
 },
 "SID0050954": {
-"checked": "2026-11-21",
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0051180": {
@@ -2988,7 +2996,7 @@
 "dub": false
 },
 "SID0057186": {
-"checked": "2026-11-15",
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0057864": {
@@ -3272,7 +3280,7 @@
 "dub": true
 },
 "SID0068105": {
-"checked": "2026-10-06",
+"checked": "2026-12-12",
 "dub": true
 },
 "SID0068234": {
@@ -3328,7 +3336,7 @@
 "dub": true
 },
 "SID0070614": {
-"checked": "2026-11-21",
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0070627": {
@@ -4227,6 +4235,10 @@
 "checked": "2026-12-05",
 "dub": true
 },
+"SID0210805": {
+"checked": "2026-12-12",
+"dub": true
+},
 "SID0211487": {
 "checked": "2026-11-13",
 "dub": false
@@ -4524,7 +4536,7 @@
 "dub": false
 },
 "SID0279125": {
-"checked": "2026-10-06",
+"checked": "2026-12-12",
 "dub": true
 },
 "SID0280757": {
@@ -4632,7 +4644,7 @@
 "dub": false
 },
 "SID0305310": {
-"checked": "2026-11-20",
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0305674": {
@@ -4811,6 +4823,10 @@
 "checked": "2026-12-06",
 "dub": false
 },
+"SID0324519": {
+"checked": "2026-12-12",
+"dub": false
+},
 "SID0324975": {
 "checked": "2026-11-21",
 "dub": false
@@ -4837,6 +4853,10 @@
 },
 "SID0327088": {
 "checked": "2026-12-09",
+"dub": false
+},
+"SID0327097": {
+"checked": "2026-12-12",
 "dub": false
 },
 "SID0328058": {
@@ -5066,6 +5086,10 @@
 "prime:104909": {
 "checked": "2026-12-05",
 "dub": true
+},
+"prime:104917": {
+"checked": "2026-12-12",
+"dub": null
 },
 "prime:104975": {
 "checked": "2026-11-07",
@@ -5695,6 +5719,10 @@
 "checked": "2026-11-18",
 "dub": true
 },
+"prime:117469": {
+"checked": "2026-12-12",
+"dub": true
+},
 "prime:117508": {
 "checked": "2026-10-06",
 "dub": null
@@ -5926,6 +5954,10 @@
 "prime:123091": {
 "checked": "2026-11-09",
 "dub": null
+},
+"prime:123179": {
+"checked": "2026-12-12",
+"dub": false
 },
 "prime:123320": {
 "checked": "2026-10-14",
@@ -6964,7 +6996,7 @@
 "dub": true
 },
 "prime:27515": {
-"checked": "2026-11-21",
+"checked": "2026-12-12",
 "dub": false
 },
 "prime:27558": {
@@ -7233,6 +7265,10 @@
 },
 "prime:33005": {
 "checked": "2026-11-19",
+"dub": false
+},
+"prime:33029": {
+"checked": "2026-12-12",
 "dub": false
 },
 "prime:3308": {
@@ -7912,7 +7948,7 @@
 "dub": true
 },
 "prime:56770": {
-"checked": "2026-10-13",
+"checked": "2026-12-12",
 "dub": true
 },
 "prime:56772": {
@@ -7968,7 +8004,7 @@
 "dub": true
 },
 "prime:58366": {
-"checked": "2026-11-21",
+"checked": "2026-12-12",
 "dub": false
 },
 "prime:5846": {
@@ -8360,7 +8396,7 @@
 "dub": true
 },
 "prime:67444": {
-"checked": "2026-11-21",
+"checked": "2026-12-12",
 "dub": false
 },
 "prime:67523": {
@@ -8500,7 +8536,7 @@
 "dub": true
 },
 "prime:72412": {
-"checked": "2026-11-21",
+"checked": "2026-12-12",
 "dub": false
 },
 "prime:7257": {
@@ -9240,7 +9276,7 @@
 "dub": false
 },
 "prime:92825": {
-"checked": "2026-11-15",
+"checked": "2026-12-12",
 "dub": false
 },
 "prime:92844": {
@@ -9270,6 +9306,10 @@
 "prime:93424": {
 "checked": "2026-12-05",
 "dub": true
+},
+"prime:93458": {
+"checked": "2026-12-12",
+"dub": false
 },
 "prime:94035": {
 "checked": "2026-12-07",
