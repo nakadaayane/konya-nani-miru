@@ -8,7 +8,7 @@
 "dub": false
 },
 "SID0002486": {
-"checked": "2026-11-23",
+"checked": "2026-12-17",
 "dub": false
 },
 "SID0002491": {
@@ -113,6 +113,10 @@
 },
 "SID0003827": {
 "checked": "2026-12-09",
+"dub": true
+},
+"SID0003832": {
+"checked": "2026-12-17",
 "dub": true
 },
 "SID0003836": {
@@ -1239,6 +1243,10 @@
 "checked": "2026-10-10",
 "dub": true
 },
+"SID0022835": {
+"checked": "2026-12-17",
+"dub": true
+},
 "SID0022841": {
 "checked": "2026-10-14",
 "dub": true
@@ -2188,7 +2196,7 @@
 "dub": false
 },
 "SID0036122": {
-"checked": "2026-11-02",
+"checked": "2026-12-17",
 "dub": false
 },
 "SID0036336": {
@@ -3363,6 +3371,10 @@
 "checked": "2026-11-12",
 "dub": false
 },
+"SID0070563": {
+"checked": "2026-12-17",
+"dub": false
+},
 "SID0070594": {
 "checked": "2026-12-05",
 "dub": true
@@ -4347,6 +4359,10 @@
 "checked": "2026-12-10",
 "dub": false
 },
+"SID0233703": {
+"checked": "2026-12-17",
+"dub": true
+},
 "SID0234526": {
 "checked": "2026-12-09",
 "dub": false
@@ -4712,7 +4728,7 @@
 "dub": false
 },
 "SID0306562": {
-"checked": "2026-11-26",
+"checked": "2026-12-17",
 "dub": false
 },
 "SID0306865": {
@@ -4740,7 +4756,7 @@
 "dub": true
 },
 "SID0308279": {
-"checked": "2026-10-14",
+"checked": "2026-12-17",
 "dub": false
 },
 "SID0310084": {
@@ -4757,6 +4773,10 @@
 },
 "SID0310585": {
 "checked": "2026-12-05",
+"dub": true
+},
+"SID0310586": {
+"checked": "2026-12-17",
 "dub": true
 },
 "SID0310596": {
@@ -4875,6 +4895,10 @@
 "checked": "2026-12-16",
 "dub": false
 },
+"SID0321434": {
+"checked": "2026-12-17",
+"dub": false
+},
 "SID0321439": {
 "checked": "2026-11-26",
 "dub": false
@@ -4926,6 +4950,10 @@
 "SID0328058": {
 "checked": "2026-11-25",
 "dub": true
+},
+"SID0328067": {
+"checked": "2026-12-17",
+"dub": false
 },
 "SID0328236": {
 "checked": "2026-12-16",
@@ -5475,6 +5503,10 @@
 "checked": "2026-10-08",
 "dub": null
 },
+"prime:111073": {
+"checked": "2026-12-17",
+"dub": null
+},
 "prime:11121": {
 "checked": "2026-12-05",
 "dub": true
@@ -6008,7 +6040,7 @@
 "dub": true
 },
 "prime:122599": {
-"checked": "2026-11-19",
+"checked": "2026-12-17",
 "dub": false
 },
 "prime:122615": {
@@ -6038,6 +6070,10 @@
 "prime:123179": {
 "checked": "2026-12-12",
 "dub": false
+},
+"prime:123264": {
+"checked": "2026-12-17",
+"dub": true
 },
 "prime:123320": {
 "checked": "2026-12-13",
@@ -6226,6 +6262,10 @@
 "prime:127398": {
 "checked": "2026-10-20",
 "dub": true
+},
+"prime:127426": {
+"checked": "2026-12-17",
+"dub": false
 },
 "prime:127541": {
 "checked": "2026-11-27",
@@ -6420,7 +6460,7 @@
 "dub": true
 },
 "prime:15830": {
-"checked": "2026-10-18",
+"checked": "2026-12-17",
 "dub": true
 },
 "prime:15872": {
@@ -6593,6 +6633,10 @@
 },
 "prime:18688": {
 "checked": "2026-12-08",
+"dub": true
+},
+"prime:18704": {
+"checked": "2026-12-17",
 "dub": true
 },
 "prime:18715": {
@@ -6896,7 +6940,7 @@
 "dub": true
 },
 "prime:24330": {
-"checked": "2026-10-06",
+"checked": "2026-12-17",
 "dub": true
 },
 "prime:24335": {
@@ -7096,8 +7140,8 @@
 "dub": true
 },
 "prime:27258": {
-"checked": "2026-11-05",
-"dub": false
+"checked": "2026-12-17",
+"dub": true
 },
 "prime:27440": {
 "checked": "2026-11-18",
@@ -7399,6 +7443,10 @@
 "checked": "2026-11-27",
 "dub": true
 },
+"prime:33591": {
+"checked": "2026-12-17",
+"dub": false
+},
 "prime:33613": {
 "checked": "2026-11-17",
 "dub": false
@@ -7602,6 +7650,10 @@
 "prime:3825": {
 "checked": "2026-12-04",
 "dub": false
+},
+"prime:38327": {
+"checked": "2026-12-17",
+"dub": true
 },
 "prime:38345": {
 "checked": "2026-11-25",
@@ -8292,7 +8344,7 @@
 "dub": false
 },
 "prime:60628": {
-"checked": "2026-11-21",
+"checked": "2026-12-17",
 "dub": false
 },
 "prime:60761": {
@@ -8332,7 +8384,7 @@
 "dub": true
 },
 "prime:62220": {
-"checked": "2026-11-04",
+"checked": "2026-12-17",
 "dub": false
 },
 "prime:62222": {
@@ -8452,7 +8504,7 @@
 "dub": true
 },
 "prime:65354": {
-"checked": "2026-10-18",
+"checked": "2026-12-17",
 "dub": true
 },
 "prime:65465": {
@@ -9025,6 +9077,10 @@
 },
 "prime:81603": {
 "checked": "2026-12-09",
+"dub": true
+},
+"prime:81605": {
+"checked": "2026-12-17",
 "dub": true
 },
 "prime:81693": {
