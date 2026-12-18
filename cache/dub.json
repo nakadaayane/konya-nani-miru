@@ -4,7 +4,7 @@
 "dub": true
 },
 "SID0002453": {
-"checked": "2026-11-12",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0002486": {
@@ -76,7 +76,7 @@
 "dub": false
 },
 "SID0003721": {
-"checked": "2026-11-24",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0003722": {
@@ -416,7 +416,7 @@
 "dub": false
 },
 "SID0013654": {
-"checked": "2026-11-23",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0013676": {
@@ -680,7 +680,7 @@
 "dub": true
 },
 "SID0016443": {
-"checked": "2026-10-30",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0016512": {
@@ -1343,6 +1343,10 @@
 "checked": "2026-12-08",
 "dub": false
 },
+"SID0023714": {
+"checked": "2026-12-18",
+"dub": false
+},
 "SID0023755": {
 "checked": "2026-10-27",
 "dub": false
@@ -1791,6 +1795,10 @@
 "checked": "2026-12-05",
 "dub": true
 },
+"SID0030050": {
+"checked": "2026-12-18",
+"dub": false
+},
 "SID0030053": {
 "checked": "2026-12-08",
 "dub": false
@@ -2015,6 +2023,10 @@
 "checked": "2026-10-10",
 "dub": true
 },
+"SID0033355": {
+"checked": "2026-12-18",
+"dub": true
+},
 "SID0033388": {
 "checked": "2026-12-01",
 "dub": false
@@ -2124,7 +2136,7 @@
 "dub": false
 },
 "SID0035399": {
-"checked": "2026-11-24",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0035400": {
@@ -3336,7 +3348,7 @@
 "dub": true
 },
 "SID0068790": {
-"checked": "2026-11-25",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0068822": {
@@ -3360,7 +3372,7 @@
 "dub": true
 },
 "SID0070036": {
-"checked": "2026-11-27",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0070037": {
@@ -3644,7 +3656,7 @@
 "dub": false
 },
 "SID0088257": {
-"checked": "2026-11-27",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0088471": {
@@ -3704,7 +3716,7 @@
 "dub": false
 },
 "SID0092568": {
-"checked": "2026-11-14",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0092570": {
@@ -3764,7 +3776,7 @@
 "dub": false
 },
 "SID0094242": {
-"checked": "2026-11-27",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0094274": {
@@ -4004,7 +4016,7 @@
 "dub": false
 },
 "SID0148795": {
-"checked": "2026-11-27",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0148806": {
@@ -4656,7 +4668,7 @@
 "dub": false
 },
 "SID0294411": {
-"checked": "2026-11-08",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0296261": {
@@ -4832,7 +4844,7 @@
 "dub": false
 },
 "SID0317682": {
-"checked": "2026-11-10",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0317781": {
@@ -4924,7 +4936,7 @@
 "dub": false
 },
 "SID0325171": {
-"checked": "2026-11-26",
+"checked": "2026-12-18",
 "dub": false
 },
 "SID0325173": {
@@ -5239,6 +5251,10 @@
 "checked": "2026-10-30",
 "dub": true
 },
+"prime:10594": {
+"checked": "2026-12-18",
+"dub": true
+},
 "prime:106000": {
 "checked": "2026-10-06",
 "dub": null
@@ -5312,7 +5328,7 @@
 "dub": false
 },
 "prime:107884": {
-"checked": "2026-11-27",
+"checked": "2026-12-18",
 "dub": false
 },
 "prime:108047": {
@@ -7343,6 +7359,10 @@
 "checked": "2026-11-03",
 "dub": true
 },
+"prime:31762": {
+"checked": "2026-12-18",
+"dub": null
+},
 "prime:31778": {
 "checked": "2026-12-05",
 "dub": true
@@ -7976,7 +7996,7 @@
 "dub": false
 },
 "prime:54732": {
-"checked": "2026-10-16",
+"checked": "2026-12-18",
 "dub": false
 },
 "prime:5478": {
@@ -8371,9 +8391,17 @@
 "checked": "2026-11-10",
 "dub": false
 },
+"prime:61351": {
+"checked": "2026-12-18",
+"dub": false
+},
 "prime:61438": {
 "checked": "2026-12-03",
 "dub": null
+},
+"prime:61839": {
+"checked": "2026-12-18",
+"dub": false
 },
 "prime:620": {
 "checked": "2026-10-13",
@@ -8658,6 +8686,10 @@
 "prime:70222": {
 "checked": "2026-11-20",
 "dub": false
+},
+"prime:70262": {
+"checked": "2026-12-18",
+"dub": true
 },
 "prime:70289": {
 "checked": "2026-11-26",
