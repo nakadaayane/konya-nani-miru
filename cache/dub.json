@@ -295,6 +295,10 @@
 "checked": "2026-10-25",
 "dub": true
 },
+"SID0010983": {
+"checked": "2026-12-27",
+"dub": false
+},
 "SID0011167": {
 "checked": "2026-12-01",
 "dub": false
@@ -673,6 +677,10 @@
 },
 "SID0015999": {
 "checked": "2026-11-18",
+"dub": false
+},
+"SID0016042": {
+"checked": "2026-12-27",
 "dub": false
 },
 "SID0016215": {
@@ -1352,7 +1360,7 @@
 "dub": true
 },
 "SID0023114": {
-"checked": "2026-10-25",
+"checked": "2026-12-27",
 "dub": true
 },
 "SID0023123": {
@@ -1564,7 +1572,7 @@
 "dub": false
 },
 "SID0026807": {
-"checked": "2026-10-15",
+"checked": "2026-12-27",
 "dub": true
 },
 "SID0026831": {
@@ -1628,7 +1636,7 @@
 "dub": true
 },
 "SID0027873": {
-"checked": "2026-12-05",
+"checked": "2026-12-27",
 "dub": false
 },
 "SID0028140": {
@@ -2371,6 +2379,10 @@
 "checked": "2026-12-08",
 "dub": false
 },
+"SID0036890": {
+"checked": "2026-12-27",
+"dub": false
+},
 "SID0036892": {
 "checked": "2026-11-22",
 "dub": false
@@ -2737,6 +2749,10 @@
 },
 "SID0044126": {
 "checked": "2026-12-03",
+"dub": false
+},
+"SID0044177": {
+"checked": "2026-12-27",
 "dub": false
 },
 "SID0044186": {
@@ -3184,7 +3200,7 @@
 "dub": true
 },
 "SID0055455": {
-"checked": "2026-11-09",
+"checked": "2026-12-27",
 "dub": false
 },
 "SID0055456": {
@@ -3288,7 +3304,7 @@
 "dub": true
 },
 "SID0058398": {
-"checked": "2026-11-21",
+"checked": "2026-12-27",
 "dub": false
 },
 "SID0058738": {
@@ -4507,6 +4523,10 @@
 "checked": "2026-12-08",
 "dub": false
 },
+"SID0191755": {
+"checked": "2026-12-27",
+"dub": false
+},
 "SID0192494": {
 "checked": "2026-12-08",
 "dub": false
@@ -4700,7 +4720,7 @@
 "dub": false
 },
 "SID0238114": {
-"checked": "2026-10-17",
+"checked": "2026-12-27",
 "dub": true
 },
 "SID0239719": {
@@ -4788,7 +4808,7 @@
 "dub": false
 },
 "SID0247339": {
-"checked": "2026-12-06",
+"checked": "2026-12-27",
 "dub": false
 },
 "SID0247916": {
@@ -6020,8 +6040,8 @@
 "dub": true
 },
 "prime:114063": {
-"checked": "2026-12-07",
-"dub": null
+"checked": "2026-12-27",
+"dub": false
 },
 "prime:114070": {
 "checked": "2026-12-04",
@@ -6056,7 +6076,7 @@
 "dub": null
 },
 "prime:114514": {
-"checked": "2026-10-17",
+"checked": "2026-12-27",
 "dub": true
 },
 "prime:114557": {
@@ -6133,6 +6153,10 @@
 },
 "prime:116060": {
 "checked": "2026-10-07",
+"dub": null
+},
+"prime:116092": {
+"checked": "2026-12-27",
 "dub": null
 },
 "prime:116103": {
@@ -6268,7 +6292,7 @@
 "dub": false
 },
 "prime:118900": {
-"checked": "2026-12-06",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:118977": {
@@ -6472,7 +6496,7 @@
 "dub": true
 },
 "prime:123322": {
-"checked": "2026-10-28",
+"checked": "2026-12-27",
 "dub": true
 },
 "prime:123327": {
@@ -6528,7 +6552,7 @@
 "dub": true
 },
 "prime:124342": {
-"checked": "2026-11-27",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:124363": {
@@ -6600,7 +6624,7 @@
 "dub": null
 },
 "prime:126088": {
-"checked": "2026-12-06",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:126090": {
@@ -6640,7 +6664,7 @@
 "dub": true
 },
 "prime:126578": {
-"checked": "2026-12-06",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:126601": {
@@ -7156,7 +7180,7 @@
 "dub": true
 },
 "prime:19659": {
-"checked": "2026-11-21",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:19695": {
@@ -8208,7 +8232,7 @@
 "dub": true
 },
 "prime:4037": {
-"checked": "2026-10-29",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:40757": {
@@ -8224,7 +8248,7 @@
 "dub": null
 },
 "prime:4246": {
-"checked": "2026-10-16",
+"checked": "2026-12-27",
 "dub": true
 },
 "prime:427": {
@@ -8596,7 +8620,7 @@
 "dub": null
 },
 "prime:56531": {
-"checked": "2026-12-06",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:56537": {
@@ -9104,7 +9128,7 @@
 "dub": false
 },
 "prime:67523": {
-"checked": "2026-11-18",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:67566": {
@@ -9152,7 +9176,7 @@
 "dub": false
 },
 "prime:69076": {
-"checked": "2026-12-06",
+"checked": "2026-12-27",
 "dub": false
 },
 "prime:69145": {
@@ -9508,8 +9532,8 @@
 "dub": false
 },
 "prime:79339": {
-"checked": "2026-12-06",
-"dub": false
+"checked": "2026-12-27",
+"dub": true
 },
 "prime:79340": {
 "checked": "2026-12-08",
@@ -9748,8 +9772,8 @@
 "dub": false
 },
 "prime:84107": {
-"checked": "2026-12-06",
-"dub": false
+"checked": "2026-12-27",
+"dub": true
 },
 "prime:84126": {
 "checked": "2026-12-08",
@@ -9837,6 +9861,10 @@
 },
 "prime:8673": {
 "checked": "2026-11-28",
+"dub": true
+},
+"prime:86945": {
+"checked": "2026-12-27",
 "dub": true
 },
 "prime:87047": {
@@ -10140,8 +10168,8 @@
 "dub": false
 },
 "prime:96740": {
-"checked": "2026-12-06",
-"dub": false
+"checked": "2026-12-27",
+"dub": true
 },
 "prime:96927": {
 "checked": "2026-11-02",
@@ -10224,8 +10252,8 @@
 "dub": false
 },
 "prime:98956": {
-"checked": "2026-12-06",
-"dub": false
+"checked": "2026-12-27",
+"dub": true
 },
 "prime:99313": {
 "checked": "2026-12-24",
@@ -10262,5 +10290,9 @@
 "prime:99904": {
 "checked": "2026-10-28",
 "dub": true
+},
+"prime:99905": {
+"checked": "2026-12-27",
+"dub": false
 }
 }
